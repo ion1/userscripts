@@ -1,5 +1,9 @@
 # YouTube Mute and Skip Ads: Change Log
 
+## next
+
+- Add yt-shopping-timely-shelf-content-view-model.
+
 ## 32 2026-10-16
 
 - Use `#movie_player.ad-interrupting` to detect ads. The previous method seems not to be reliable anymore.

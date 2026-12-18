@@ -71,7 +71,8 @@ ytmusic-app:has(#movie_player.ad-showing)
 /* These popups are showing up on top of the video with a hidden dismiss button
  * since 2024-09-25.
  */
-.ytp-suggested-action-badge {
+.ytp-suggested-action-badge,
+yt-shopping-timely-shelf-content-view-model /* Added on 2026-12-18. */ {
   visibility: hidden !important;
 }
 
