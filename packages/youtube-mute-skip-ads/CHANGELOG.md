@@ -3,6 +3,7 @@
 ## next
 
 - Add yt-shopping-timely-shelf-content-view-model.
+- Use `#movie_player.ad-showing` instead of `#movie_player.ad-interrupting`. The latter is not added when an ad replaces the content of a livestream.
 
 ## 32 2026-10-16
 

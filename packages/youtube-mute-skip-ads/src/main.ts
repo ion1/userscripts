@@ -98,8 +98,8 @@ function main(): void {
     onAdded({ elem: moviePlayer, signal }) {
       observeHasClass({
         elem: moviePlayer,
-        name: "#movie_player .ad-interrupting",
-        className: "ad-interrupting",
+        name: "#movie_player .ad-showing",
+        className: "ad-showing",
         signal,
         onAdded: adIsPlaying,
       });
