@@ -15,9 +15,9 @@
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@ion1/prettier-config": "workspace:*",
-    "eslint": "^10.11.0",
-    "eslint-config-prettier": "^10.1.8",
-    "prettier": "^3.9.9",
-    "typescript-eslint": "^8.71.0"
+    "eslint": "^10.16.0",
+    "eslint-config-prettier": "^10.1.9",
+    "prettier": "^3.10.2",
+    "typescript-eslint": "^8.74.0"
   }
 }

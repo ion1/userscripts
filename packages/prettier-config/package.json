@@ -10,6 +10,6 @@
     "prettier": "^3.9.9"
   },
   "devDependencies": {
-    "prettier": "^3.9.9"
+    "prettier": "^3.10.2"
   }
 }
